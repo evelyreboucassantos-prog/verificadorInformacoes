@@ -1,0 +1,67 @@
+*{
+   margin: 0;
+   padding: 0;
+}
+  body{
+    display:flex;
+    flex-direction: column;
+    margin-right: 100vh;
+
+}
+main{
+    flex: 1;
+
+}
+
+
+section{
+    display: flex;
+    gap:16px;
+}
+
+.cabecalho{
+ color:green;
+padding: 15px 25px;
+display: flex;
+justify-content:space-between;
+align-items: cater;
+background-color:yellow
+
+}
+
+.cartao{
+margin: 20px;
+width: 260px;
+height: 200px;
+
+}
+
+.cartao-imagem{
+width: 100%;
+
+}
+
+.cartao-interno{
+  position: relative;
+  transition: trasform 0.8s;
+  transform-style: preserve-3d;
+
+
+}
+.cartao:hover   .cartao-interno{
+   transform:rotateY(180dg)
+}
+
+.cartao-frete, .cartao-verso{
+   position:bsolute;
+   border-radius: 12px;
+   box-shadow: 0 6px 12px rgb(0,0,0, 0.15);
+   backface-visibility: hidden;
+}
+
+.cartao-verso{
+   transform: rotate(180eg);
+
+}
+
+
